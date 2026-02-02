@@ -10,7 +10,7 @@ public class Practica0{
 		System.out.printf("Bienvenido %s al curso de POO\n",nombre);
 	}
 	public static void main(String args[]){
-		tun();
+		run();
 	}
 
 }
